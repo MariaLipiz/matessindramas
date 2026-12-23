@@ -9,7 +9,8 @@
   --border: #c9c9c7;
   --brand-blue: #b0e4fc;
   --brand-navy: #0b1633;
-  --grid-blue: rgb(169 226 255 / 30%);
+  --grid-blue: rgb(169 226 255 / 18%);
+  --reading-text: clamp(1.125rem, 0.9rem + 0.63vw, 1.55rem);
   --page-gutter: clamp(1rem, 4vw, 2.5rem);
   --site-width: 72rem;
   --reading-width: 44rem;
@@ -55,7 +56,7 @@ body > main {
 .site-footer {
   justify-content: flex-end;
   padding-block: 1.25rem;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .site-footer a:hover {
@@ -71,7 +72,7 @@ body > main {
 .section {
   width: min(100%, var(--reading-width));
   margin-inline: auto;
-  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  font-size: var(--reading-text);
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
@@ -98,22 +99,22 @@ body > main {
 }
 
 .title {
-  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-size: clamp(2rem, 3.9vw, 3.15rem);
   line-height: 1.15;
 }
 
 .heading {
-  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-size: clamp(1.95rem, 4.3vw, 3.3rem);
   line-height: 1.1;
 }
 
 .subheading {
-  font-size: clamp(1.35rem, 2.5vw, 2rem);
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
   line-height: 1.2;
 }
 
 .subtitle {
-  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  font-size: var(--reading-text);
   line-height: 1.65;
 }
 
@@ -133,14 +134,14 @@ body > main {
 
 .landing .title {
   max-width: 68rem;
-  font-size: clamp(2.1rem, 4.65vw, 4rem);
+  font-size: clamp(2.4rem, 5.3vw, 4.65rem);
   line-height: 1.06;
 }
 
 .landing-intro {
   max-width: 68rem;
-  margin-block-start: clamp(0.75rem, 1.5vw, 1.1rem);
-  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  margin-block-start: clamp(1.25rem, 2.3vw, 2rem);
+  font-size: var(--reading-text);
   line-height: 1.65;
   text-wrap: pretty;
 }
@@ -162,9 +163,12 @@ body > main {
   margin-inline: 0;
 }
 
-.landing .newsletter-form + .heading,
-.landing .landing-cta {
+.landing .newsletter-form + .heading {
   margin-block-start: clamp(2rem, 5vw, 3.5rem);
+}
+
+.landing .landing-cta {
+  margin-block-start: clamp(0.75rem, 1.4vw, 1.25rem);
 }
 
 .list {
@@ -199,7 +203,7 @@ ol.list {
   padding: 0.9rem 1.3rem;
   background-color: var(--brand-navy);
   color: var(--paper);
-  font-size: clamp(1rem, 1.2vw, 1.08rem);
+  font-size: clamp(1.125rem, 1.4vw, 1.2rem);
   font-weight: 650;
   line-height: 1.35;
   text-align: center;
@@ -233,7 +237,7 @@ ol.list {
   display: block;
   margin-bottom: 0.45rem;
   color: var(--ink);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   font-weight: 650;
 }
 
@@ -245,7 +249,7 @@ ol.list {
   padding: 0.8rem 0.95rem;
   background-color: var(--paper);
   color: var(--ink);
-  font-size: 1rem;
+  font-size: 1.125rem;
 }
 
 .email-input::placeholder {
@@ -257,7 +261,7 @@ ol.list {
   align-items: flex-start;
   gap: 0.65rem;
   color: var(--muted-text);
-  font-size: 0.9rem;
+  font-size: 1rem;
   line-height: 1.5;
   cursor: pointer;
 }
@@ -278,7 +282,7 @@ ol.list {
 
 .form-feedback {
   color: var(--body-text);
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .form-feedback:empty {
@@ -330,7 +334,7 @@ ol.list {
 }
 
 .legal-section .heading {
-  font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+  font-size: clamp(1.4rem, 2.65vw, 1.9rem);
   text-wrap: pretty;
 }
 
@@ -354,19 +358,17 @@ ol.list {
 
   .landing .title {
     max-width: 78rem;
-    font-size: clamp(3.65rem, 4.8vw, 5.85rem);
+    font-size: clamp(4.2rem, 5.3vw, 6.4rem);
   }
 
   .landing-intro {
     max-width: 78rem;
-    margin-top: clamp(1rem, 2vw, 1.75rem);
-    font-size: clamp(1.15rem, 1.4vw, 1.45rem);
   }
 }
 
 @media (max-width: 620px) {
   .landing .title {
-    font-size: clamp(2.1rem, 8.9vw, 3.3rem);
+    font-size: clamp(2.4rem, 9.7vw, 3.8rem);
   }
 
   .button-primary {
