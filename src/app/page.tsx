@@ -28,7 +28,7 @@ export default function Home() {
 
       <section className="section flow landing-cta">
         <p>
-          Por eso, te traigo <span className="font-semibold">una estrategia muy simple que podrás aplicar hoy mismo</span> para hacer tu estudio más eficiente, y ya de paso, que todo deje de sonar a chino.
+          Por eso, te traigo <span className="font-semibold">una estrategia muy simple que podrás aplicar hoy mismo</span> para ser capaz de entender el temario y poder hacer demostraciones sin necesidad de memorizarselas.
         </p>
         <p>
           ¿Que hay que hacer para conseguirla?
