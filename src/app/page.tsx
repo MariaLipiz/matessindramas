@@ -9,35 +9,32 @@ export default function Home() {
 
       <section className="landing-intro">
         <p>
-          Tus apuntes son un cacao y suenan a chino.
+          Tus apuntes te suenan a chino.
         </p>
 
         <p>
           Definición. Proposición. Teorema. Corolario… Y así, en bucle.
         </p>
         <p>
-          Mecanizar ejercicios es misión imposible. Dos ejercicios iguales se razonan de maneras distintas.
+          Mecanizar ejercicios es misión imposible.
         </p>
         <p>
-          El profesor viene a clase a hacer de todo menos explicar y todo se da por sabido. -Esto ya se vio el año pasado-.
+          El profesor viene a clase a todo menos a explicar y todo se da por sabido.
         </p>
         <p>
-          Ves que entiendes toda la teoría y aun así, cuanto tienes un ejercicio delante, no sabes ni por donde pillarlo.
+          Entiendes toda la teoría, pero cuando tienes un ejercicio delante no sabes ni por donde empezar.
         </p>
         <p>
-          Los exámenes son una ida de olla y aparecen cosas que ni has visto ni nadie sabe de donde han salido.
+          Los exámenes son una ida de olla y aparecen cosas que no has visto.
         </p>
         <p>
           De la nada, te piden inventarte cosas y sacarte resultados de la manga que no sabías ni que existían.
         </p>
         <p>
-          Echas horas y horas en la biblioteca o en casa estudiando porque ves que sino, no te da.
+          Echas horas y horas estudiando porque ves que sino, no te da.
         </p>
         <p>
-          No tienes tiempo para ti y ves que no llegas a todo. La carga de trabajo es descomunal.
-        </p>
-        <p>
-          Y no encuentras libro ni video de Youtube que te salve.
+          No tienes tiempo y ves que no llegas a todo. La carga de trabajo es descomunal y no encuentras libro, IA ni video de Youtube que te salve.
         </p>
       </section>
 
