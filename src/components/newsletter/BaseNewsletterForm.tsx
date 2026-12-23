@@ -13,7 +13,7 @@ type BaseNewsletterFormProps = {
 export default function BaseNewsletterForm({
   endpoint,
   redirectTo = "/confirma-tu-email",
-  buttonText = "Vale",
+  buttonText = "Quiero la estrategia",
 }: BaseNewsletterFormProps) {
   const [email, setEmail] = useState("");
   const [acceptedPrivacy, setAcceptedPrivacy] = useState(false);
