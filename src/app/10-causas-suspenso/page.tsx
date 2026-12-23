@@ -29,9 +29,9 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <main>
-      <section className="section space-y-8 mb-12 text-base sm:text-xl font-normal mt-4">
-        <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl lg:text-6xl">Las 10 razones más habituales por las que se suspende matemáticas</h1>
+    <main className="page">
+      <section className="section flow">
+        <h1 className="title">Las 10 razones más habituales por las que se suspende matemáticas</h1>
 
         <p>
           Te voy a compartir las 10 razones más habituales por las que se
@@ -70,26 +70,26 @@ export default function Page() {
           estas razones o más.
         </p>
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">10. Copiar del compañero erróneo</h2>
+        <h2 className="heading">10. Copiar del compañero erróneo</h2>
 
         <p>
-        Poco se habla de esto pero sí. 
-        </p>
-
-    
-
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">9.- Pensar que es imposible que un resultado de algo distinto a un numero entero</h2>
-
-        <p>
-        En la universidad no tanto, pero en el instituto que las soluciones de una ecuacion den algo como raiz de 2 o 1/4 no entra en la cabeza de casi nadie. 
-        </p>
-
-        <p>
-        Por esto, el alumno en cuestion piensa que lo ha hecho mal y termina inventandose algo para que le de exacto. 
+        Poco se habla de esto pero sí.
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">8.- Poca coherencia entre la capacidad de uno y el esfuerzo empleado</h2>
+
+        <h2 className="heading">9.- Pensar que es imposible que un resultado de algo distinto a un numero entero</h2>
+
+        <p>
+        En la universidad no tanto, pero en el instituto que las soluciones de una ecuacion den algo como raiz de 2 o 1/4 no entra en la cabeza de casi nadie.
+        </p>
+
+        <p>
+        Por esto, el alumno en cuestion piensa que lo ha hecho mal y termina inventandose algo para que le de exacto.
+        </p>
+
+
+        <h2 className="heading">8.- Poca coherencia entre la capacidad de uno y el esfuerzo empleado</h2>
 
         <p>
         Si algo te cuesta, pon el trabajo adecuado para que te cueste menos.
@@ -100,15 +100,15 @@ export default function Page() {
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">7.- Creer que solo entra el tipo exacto de ejercicio que se vio en clase y que nadie nunca jamás te podrá preguntar otra cosa distinta que te obligue a usar el cerebro</h2>
+        <h2 className="heading">7.- Creer que solo entra el tipo exacto de ejercicio que se vio en clase y que nadie nunca jamás te podrá preguntar otra cosa distinta que te obligue a usar el cerebro</h2>
 
         <p>
-        Recuerda que en matematicas se evalua tu capacidad para usar el cerebro y resolver problemas que nunca antes has visto, no lo bien que te memorizaste cuatro pasos para resolver una ecuación. 
+        Recuerda que en matematicas se evalua tu capacidad para usar el cerebro y resolver problemas que nunca antes has visto, no lo bien que te memorizaste cuatro pasos para resolver una ecuación.
         </p>
 
-        
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">6.- Memorizar y quedarse en blanco en medio del examen</h2>
+
+        <h2 className="heading">6.- Memorizar y quedarse en blanco en medio del examen</h2>
 
         <p>
         Mismo comentario de antes.
@@ -119,7 +119,7 @@ export default function Page() {
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">5.- Pensar que es imposible que lo que tienes delante sea tan facil / no tenga trampa</h2>
+        <h2 className="heading">5.- Pensar que es imposible que lo que tienes delante sea tan facil / no tenga trampa</h2>
 
         <p>
         Esto genera el mismo efecto que ver una fracción en un examen.
@@ -130,14 +130,14 @@ export default function Page() {
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">4.- Nerviosismo excesivo e incapacidad de entender que si se suspende nadie va a morir y habrá más oportunidades</h2>
+        <h2 className="heading">4.- Nerviosismo excesivo e incapacidad de entender que si se suspende nadie va a morir y habrá más oportunidades</h2>
 
         <p>
-        Este fenómeno lo acabamos de ver con la selectividad. 
+        Este fenómeno lo acabamos de ver con la selectividad.
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">3.- Creer que la lógica y el sentido común no funcionan aquí y terminar haciendo cosas ilógicas y sin sentido</h2>
+        <h2 className="heading">3.- Creer que la lógica y el sentido común no funcionan aquí y terminar haciendo cosas ilógicas y sin sentido</h2>
 
         <p>
         Esto les sucede especialmente a aquellos alumnos a los que nunca nadie jamas les ha explicado matematicas de otra forma que no sea diciendo:
@@ -147,14 +147,14 @@ export default function Page() {
         "Si ves esto haces esto, y si el enunciado dice esto haces esto otro, y primero sumas, y luego haces noseque"
         </p>
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">2.- Ser incapaz de admitir que lo que has hecho hasta ahora no ha dado resultados</h2>
+        <h2 className="heading">2.- Ser incapaz de admitir que lo que has hecho hasta ahora no ha dado resultados</h2>
 
         <p>
-        Esto, te impide probar otros caminos para llegar hasta tu aprobado. 
+        Esto, te impide probar otros caminos para llegar hasta tu aprobado.
         </p>
 
 
-        <h2 className="mx-auto text-gray-900 text-2xl font-bold tracking-tighter sm:text-3xl lg:text-4xl mt-12">1.- Poco o nulo interes</h2>
+        <h2 className="heading">1.- Poco o nulo interes</h2>
 
         <p>
         ¿Sabes esa frase que dicen mucho los padres de "si invirtieses el mismo tiempo que inviertes en jugar a la play en estudiar, sacabas dieces"?

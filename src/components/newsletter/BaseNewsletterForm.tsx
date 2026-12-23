@@ -72,89 +72,41 @@ export default function BaseNewsletterForm({
   }
 
   return (
-    <div className="w-full max-w-[620px]">
-      <form onSubmit={handleSubmit} className="flex flex-col gap-3">
-        <div className="flex flex-col gap-3 sm:hidden">
-          <input
-            type="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="Tu email"
-            required
-            className="h-[68px] w-full rounded-lg border border-slate-300 bg-white px-5 text-8 text-slate-900 outline-none placeholder:text-slate-500 focus:border-slate-500"
-          />
+    <form onSubmit={handleSubmit} className="newsletter-form" aria-busy={loading}>
+      <label>
+        <span className="email-label">Tu email</span>
+        <input
+          type="email"
+          name="email"
+          autoComplete="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          required
+          className="email-input"
+        />
+      </label>
 
-          <label className="flex items-center gap-2 text-[14px] text-slate-800">
-            <input
-              type="checkbox"
-              checked={acceptedPrivacy}
-              onChange={(e) => setAcceptedPrivacy(e.target.checked)}
-              className="h-4 w-4"
-            />
-            <span>
-              Acepto la{" "}
-              <Link href="/legal" className="text-sky-600 underline">
-                política de privacidad
-              </Link>
-            </span>
-          </label>
+      <label className="consent-row">
+        <input
+          type="checkbox"
+          checked={acceptedPrivacy}
+          onChange={(e) => setAcceptedPrivacy(e.target.checked)}
+        />
+        <span>
+          Acepto la <Link href="/legal">política de privacidad</Link>
+          <span className="hidden sm:inline">
+            {" "}<span className="line-through">aunque no la haya leido</span>
+          </span>
+        </span>
+      </label>
 
-          <button
-            type="submit"
-            disabled={loading}
-            className="h-[68px] w-full rounded-lg bg-[#0B1633] px-5 text-8 font-semibold text-white transition hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {loading ? "..." : buttonText}
-          </button>
-        </div>
+      <button type="submit" disabled={loading} className="button-primary">
+        {loading ? "..." : buttonText}
+      </button>
 
-        <div className="hidden sm:flex sm:flex-col sm:gap-3">
-          <div className="flex gap-3 items-start">
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="Tu email"
-              required
-              className="h-[68px] w-full rounded-lg border border-slate-300 bg-white px-5 text-8 text-slate-900 outline-none placeholder:text-slate-500 focus:border-slate-500"
-            />
-
-            <button
-              type="submit"
-              disabled={loading}
-              className="h-[68px] min-w-30 rounded-lg bg-[#0B1633] px-5 text-8 font-semibold text-white transition hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60"
-            >
-              {loading ? "..." : buttonText}
-            </button>
-          </div>
-
-          <label className="flex items-center gap-2 text-[14px] text-slate-800">
-            <input
-              type="checkbox"
-              checked={acceptedPrivacy}
-              onChange={(e) => setAcceptedPrivacy(e.target.checked)}
-              className="h-4 w-4"
-            />
-            <span>
-              Acepto la{" "}
-              <Link href="/legal" className="text-sky-600 underline">
-                política de privacidad
-              </Link>&nbsp;
-              <span className="line-through">aunque no la haya leido</span>
-            </span>
-          </label>
-        </div>
-
-        {message ? (
-          <p
-            className={`text-sm ${
-              success ? "text-green-700" : "text-red-600"
-            }`}
-          >
-            {message}
-          </p>
-        ) : null}
-      </form>
-    </div>
+      <p className="form-feedback" role={success === false ? "alert" : "status"}>
+        {message}
+      </p>
+    </form>
   );
 }

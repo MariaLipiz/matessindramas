@@ -58,11 +58,11 @@ export default function OfferCountdown({
 
   if (expired) {
     return (
-      <div className="space-y-4">
-        <p className="text-base sm:text-xl">
+      <div className="flow">
+        <p>
           Esta oferta ya ha caducado.
         </p>
-        <p className="text-base sm:text-xl">
+        <p>
           Ya no puedes comprar este producto.
         </p>
       </div>
@@ -70,21 +70,15 @@ export default function OfferCountdown({
   }
 
   return (
-    <div className="flex items-end gap-4">
-      <div className="flex h-[92px] w-[92px] flex-col rounded-lg items-center justify-center bg-gray-200">
-      <span className="text-4xl font-semibold tracking-tight text-red-500">
-          {mins}
-        </span>
-        <span className="text-sm text-red-500">mins</span>
+    <div className="countdown">
+      <div className="countdown-part">
+        <span>{mins}</span>
+        <span className="countdown-label">mins</span>
       </div>
-
-      <div className="pb-5 text-4xl font-semibold text-slate-900">:</div>
-
-      <div className="flex h-[92px] w-[92px] flex-col rounded-lg items-center justify-center bg-gray-200">
-        <span className="text-4xl font-semibold tracking-tight text-red-500">
-          {secs}
-        </span>
-        <span className="text-sm text-red-500">seg</span>
+      <span aria-hidden="true">:</span>
+      <div className="countdown-part">
+        <span>{secs}</span>
+        <span className="countdown-label">seg</span>
       </div>
     </div>
   );
