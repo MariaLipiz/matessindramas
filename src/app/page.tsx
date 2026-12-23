@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <main className="page landing">
       <h1 className="title">
-        ¿La carrera de <span className="highlight">mates</span> te trae por la calle de la amargura?
+        ¿La <span className="highlight">carrera de mates</span> te trae por la calle de la amargura?
       </h1>
 
       <section className="landing-intro">
