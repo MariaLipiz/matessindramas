@@ -2,38 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
-const LIST_CONFIG = {
-  principal: {
-    listIdEnv: "CM_LIST_ID_PRINCIPAL",
-  },
-  nudesymas: {
-    listIdEnv: "CM_LIST_ID_NUDESYMAS",
-  },
-  mates: {
-    listIdEnv: "CM_LIST_ID_MATES",
-  },
-} as const;
-
-type ListKey = keyof typeof LIST_CONFIG;
-
-function isListKey(value: string): value is ListKey {
-  return value in LIST_CONFIG;
-}
-
-export async function POST(
-  req: NextRequest,
-  context: { params: Promise<{ listKey: string }> }
-) {
+export async function POST(req: NextRequest) {
   try {
-    const { listKey } = await context.params;
-
-    if (!isListKey(listKey)) {
-      return NextResponse.json(
-        { ok: false, error: "Lista de correo no encontrada." },
-        { status: 404 }
-      );
-    }
-
     const { email, acceptedPrivacy } = await req.json();
 
     if (!acceptedPrivacy) {
@@ -62,7 +32,7 @@ export async function POST(
     }
 
     const apiKey = process.env.CM_API_KEY;
-    const listId = process.env[LIST_CONFIG[listKey].listIdEnv];
+    const listId = process.env.CM_LIST_ID_MATES;
 
     if (!apiKey || !listId) {
       return NextResponse.json(
